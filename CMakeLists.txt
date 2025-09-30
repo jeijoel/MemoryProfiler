@@ -1,6 +1,7 @@
-cmake_minimum_required(VERSION 4.0)
+cmake_minimum_required(VERSION 3.16)
 project(MemoryProfiler)
 
-set(CMAKE_CXX_STANDARD 26)
+set(CMAKE_CXX_STANDARD 17)
 
-add_executable(MemoryProfiler gui/main.cpp)
+add_subdirectory(libprofiler)
+add_subdirectory(gui)
